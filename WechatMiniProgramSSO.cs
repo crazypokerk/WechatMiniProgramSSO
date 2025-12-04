@@ -172,7 +172,7 @@ public class WechatMiniProgramSso : ForguncyApi
 
         Logger.Debug($"!!!SuccessInfo: Get Forguncy Token Succeed: {ssoToken}");
 
-        resultUrl = $"{baseUrl}?&token={ssoToken}";
+        resultUrl = $"{baseUrl}?token={ssoToken}";
         Logger.Debug($"!!!SuccessInfo: Get Forguncy result URL Succeed: {resultUrl}");
 
         return new string[] { resultUrl, ssoToken };

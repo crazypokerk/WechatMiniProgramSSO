@@ -15,3 +15,4 @@ E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\Wech
 E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\refint\WechatMiniProgramSSO.dll
 E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.pdb
 E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\ref\WechatMiniProgramSSO.dll
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.sourcelink.json

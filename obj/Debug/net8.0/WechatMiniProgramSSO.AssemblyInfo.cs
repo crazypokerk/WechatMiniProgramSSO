@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WechatMiniProgramSSO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc589b6b1bd3a30dea35fb0568cb1d582fed7a30")]
 [assembly: System.Reflection.AssemblyProductAttribute("WechatMiniProgramSSO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WechatMiniProgramSSO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
