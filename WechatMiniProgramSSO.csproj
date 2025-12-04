@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Reference Include="Forguncy.Log.Abstractions">
+        <HintPath>..\..\..\ForguncyDesigner\Forguncy 11\WebSite\bin\Forguncy.Log.Abstractions.dll</HintPath>
+      </Reference>
+      <Reference Include="GrapeCity.Forguncy.ServerApi">
+        <HintPath>..\..\..\ForguncyDesigner\Forguncy 11\WebSite\bin\GrapeCity.Forguncy.ServerApi.dll</HintPath>
+      </Reference>
+      <Reference Include="Newtonsoft.Json">
+        <HintPath>..\..\..\ForguncyDesigner\Forguncy 11\WebSite\bin\Newtonsoft.Json.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+    
+    <ItemGroup>
+        <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    </ItemGroup>
+
+</Project>

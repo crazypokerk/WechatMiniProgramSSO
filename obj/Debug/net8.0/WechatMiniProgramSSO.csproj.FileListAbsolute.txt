@@ -1,0 +1,17 @@
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\bin\Debug\net8.0\WechatMiniProgramSSO.deps.json
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\bin\Debug\net8.0\WechatMiniProgramSSO.dll
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\bin\Debug\net8.0\WechatMiniProgramSSO.pdb
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\bin\Debug\net8.0\Forguncy.Log.Abstractions.dll
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\bin\Debug\net8.0\GrapeCity.Forguncy.ServerApi.dll
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\bin\Debug\net8.0\GrapeCity.Forguncy.ServerApi.xml
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.csproj.AssemblyReference.cache
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.GeneratedMSBuildEditorConfig.editorconfig
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.AssemblyInfoInputs.cache
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.AssemblyInfo.cs
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.csproj.CoreCompileInputs.cache
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMi.CF86F514.Up2Date
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.dll
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\refint\WechatMiniProgramSSO.dll
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\WechatMiniProgramSSO.pdb
+E:\RiderProjects\WechatMiniProgramSSO\WechatMiniProgramSSO\obj\Debug\net8.0\ref\WechatMiniProgramSSO.dll
